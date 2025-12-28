@@ -1,0 +1,11 @@
+format = 0
+
+[package]
+name = "github.com/luyten-orion/codec-cfg"
+
+[dependencies.sigil]
+src        = "github.com/luyten-orion/sigil"
+origin     = "git"
+scheme     = "https"
+#version    = "0.4.2"
+refr       = "HEAD"
